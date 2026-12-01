@@ -4,11 +4,16 @@
   "private": true,
   "description": "Offline-first Daily Hustle Tracker Android app",
   "scripts": {
-    "build": "echo Static app ready"
+    "build": "esbuild src/native-files.js --bundle --format=iife --outfile=www/native-files.js"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
     "@capacitor/cli": "^7.4.3",
-    "@capacitor/core": "^7.4.3"
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/filesystem": "^7.0.0",
+    "@capacitor/share": "^7.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
   }
 }
